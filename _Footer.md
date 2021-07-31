@@ -1,1 +1,1 @@
-https://www.thairis.net
+https://www.thairis.net OpenSource Radiology Information System
